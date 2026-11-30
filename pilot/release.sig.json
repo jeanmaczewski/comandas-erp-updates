@@ -2,6 +2,6 @@
   "signatureFormat": 1,
   "algorithm": "ECDSA-P256-SHA256-DER",
   "keyId": "95ced4d22854e23b9a38b2340860e1c429138d15cced5459c9154e9853ae2131",
-  "manifestSha256": "2baca0d94e4d515d3af1ff272def916f190b4b7613edf062d8876454ba21a67e",
-  "signatureBase64": "MEUCIQCrHmEfATkIJbvmQMzrc6JvNjA+WPEtT4/epTKy4NwtaAIgS+x4pibqYyezD03QVXeFmOWM0L7Dx3VzJsYwDPQsqEo="
+  "manifestSha256": "85579cc8fe3bc2add71a148d170716a1279e42922d558c63bf8d91246e97817e",
+  "signatureBase64": "MEUCIAQi2XFZYTc9x4p41Cr5CmByKuR+eIc8iQbKkPM+ZNKzAiEAw1CUrM1PpIdeSTF/B2Z0vdqRnIzeQvJAblH2/yqV65Q="
 }
