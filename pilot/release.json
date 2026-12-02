@@ -1,20 +1,20 @@
 {
     "manifestFormat":  1,
     "product":  "ComandasERP",
-    "releaseId":  "0.31.2-pilot",
+    "releaseId":  "0.31.3-pilot",
     "channel":  "pilot",
-    "version":  "0.31.2",
-    "minimumVersion":  "0.30.1",
-    "publishedAtUtc":  "2026-11-30T16:59:59.5348604Z",
+    "version":  "0.31.3",
+    "minimumVersion":  "0.31.2",
+    "publishedAtUtc":  "2026-12-02T01:47:35.4409644Z",
     "rolloutPercentage":  10,
     "artifacts":  [
                       {
                           "platform":  "win-x64",
                           "kind":  "windows-update-zip",
-                          "fileName":  "ComandasERP-Atualizacao-0.31.2-Windows-x64.zip",
-                          "url":  "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.31.2/ComandasERP-Atualizacao-0.31.2-Windows-x64.zip",
-                          "size":  259970313,
-                          "sha256":  "7ddb1d343754124917057b6f40d756fd94e0c6e006dd79bc68057dd1592e1930"
+                          "fileName":  "ComandasERP-Atualizacao-0.31.3-Windows-x64.zip",
+                          "url":  "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.31.3/ComandasERP-Atualizacao-0.31.3-Windows-x64.zip",
+                          "size":  274116136,
+                          "sha256":  "500076d90c07e592c59948b9328febfcef804d3a2fd6cb812729af1d09650357"
                       }
                   ]
 }
