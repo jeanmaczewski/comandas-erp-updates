@@ -5,8 +5,8 @@
     "channel":  "stable",
     "version":  "0.31.6",
     "minimumVersion":  "0.31.2",
-    "publishedAtUtc":  "2026-12-04T19:06:09.1386545Z",
-    "rolloutPercentage":  100,
+    "publishedAtUtc":  "2026-12-04T20:53:58.5200297Z",
+    "rolloutPercentage":  0,
     "artifacts":  [
                       {
                           "platform":  "win-x64",
