@@ -1,20 +1,20 @@
 {
   "manifestFormat": 1,
   "product": "ComandasERP",
-  "releaseId": "0.31.5-pilot",
+  "releaseId": "0.31.6-homologacao-pilot",
   "channel": "pilot",
-  "version": "0.31.5",
+  "version": "0.31.6",
   "minimumVersion": "0.31.2",
-  "publishedAtUtc": "2026-12-03T00:46:29+00:00",
-  "rolloutPercentage": 10,
+  "publishedAtUtc": "2026-12-04T01:47:45+00:00",
+  "rolloutPercentage": 100,
   "artifacts": [
     {
       "platform": "win-x64",
       "kind": "windows-update-zip",
-      "fileName": "ComandasERP-Atualizacao-0.31.5-Windows-x64.zip",
-      "url": "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.31.5-homologacao/ComandasERP-Atualizacao-0.31.5-Windows-x64.zip",
-      "size": 260100768,
-      "sha256": "e98b188f6d17ae20abc420ba9dd483cb531f4d6fac2346361fb80171ce077634"
+      "fileName": "ComandasERP-Atualizacao-0.31.6-Windows-x64.zip",
+      "url": "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.31.6-homologacao/ComandasERP-Atualizacao-0.31.6-Windows-x64.zip",
+      "size": 268088143,
+      "sha256": "226587f083b41b0a6c258f441608772fd9c6290d361e392471dfef80df33c6fb"
     }
   ]
 }
