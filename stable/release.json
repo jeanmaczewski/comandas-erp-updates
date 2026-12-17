@@ -1,20 +1,20 @@
 {
-    "manifestFormat":  1,
-    "product":  "ComandasERP",
-    "releaseId":  "0.31.9-stable",
-    "channel":  "stable",
-    "version":  "0.31.9",
-    "minimumVersion":  "0.31.8",
-    "publishedAtUtc":  "2026-12-14T23:00:20.6122295Z",
-    "rolloutPercentage":  100,
-    "artifacts":  [
-                      {
-                          "platform":  "win-x64",
-                          "kind":  "windows-update-zip",
-                          "fileName":  "ComandasERP-Atualizacao-0.31.9-Windows-x64.zip",
-                          "url":  "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.31.9/ComandasERP-Atualizacao-0.31.9-Windows-x64.zip",
-                          "size":  268337128,
-                          "sha256":  "6afab6489fdf1c2eda69026f7c596dfb40552d7cea308a2dc87f41c937cf254b"
-                      }
-                  ]
+  "manifestFormat": 1,
+  "product": "ComandasERP",
+  "releaseId": "0.32.0-stable",
+  "channel": "stable",
+  "version": "0.32.0",
+  "minimumVersion": "0.31.2",
+  "publishedAtUtc": "2026-12-17T00:55:04Z",
+  "rolloutPercentage": 100,
+  "artifacts": [
+    {
+      "platform": "win-x64",
+      "kind": "windows-update-zip",
+      "fileName": "ComandasERP-Atualizacao-0.32.0-Windows-x64.zip",
+      "url": "https://github.com/jeanmaczewski/comandas-erp-updates/releases/download/v0.32.0/ComandasERP-Atualizacao-0.32.0-Windows-x64.zip",
+      "size": 268450226,
+      "sha256": "eb24f9c1680c965a44ad14c872c8ebb0549adc24633718f61fee97d42556a022"
+    }
+  ]
 }
